@@ -1,0 +1,61 @@
+html { scroll-behavior: smooth; }
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #0a0a0d !important;
+  color: #f1f1f3;
+}
+header {
+  background: radial-gradient(circle at top, #241116 0%, #0a0a0d 65%) !important;
+}
+main { background: transparent !important; }
+.card {
+  background: #141419 !important;
+  border-color: #292932 !important;
+  border-radius: 1.25rem !important;
+}
+.card:hover {
+  border-color: #5a252d !important;
+}
+.navbar {
+  backdrop-filter: blur(10px);
+}
+.navbar .nav-link {
+  padding: .55rem .85rem;
+  border-radius: .6rem;
+  color: #c8c8ce;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  background: #251116;
+  color: #ff6877 !important;
+}
+.display-3 { letter-spacing: -.04em; }
+.text-light-emphasis { color: #b8b8c0 !important; }
+.text-secondary { color: #92929c !important; }
+.btn-danger {
+  background: #c93647;
+  border-color: #c93647;
+  border-radius: .7rem;
+  padding: .65rem 1.15rem;
+}
+.btn-danger:hover {
+  background: #a92d3b;
+  border-color: #a92d3b;
+}
+.form-control {
+  background: #0f0f13 !important;
+  border-color: #303039 !important;
+  color: #f1f1f3 !important;
+  border-radius: .7rem;
+}
+.form-control:focus {
+  border-color: #c93647 !important;
+  box-shadow: 0 0 0 .2rem rgba(201,54,71,.15) !important;
+}
+.table {
+  --bs-table-bg: #111116;
+  --bs-table-striped-bg: #17171d;
+  --bs-table-hover-bg: #1d1d24;
+}
+footer { background: #08080a !important; }

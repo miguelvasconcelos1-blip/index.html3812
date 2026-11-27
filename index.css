@@ -259,3 +259,5 @@ body { font-family: "Roboto", system-ui, sans-serif; }
 .toast-feedback.show { opacity:1; transform:translateY(0); }
 footer { background:#08080a; border-top:1px solid #29232a; color:#85858e; }
 @media(max-width:575px) { .collection-item { flex-direction:column; } .item-actions { width:100%; } .item-actions button { flex:1; } .display-3 { font-size:2.5rem; } }
+
+.toast-feedback.feedback-erro { border-left-color: #e0a52b; }

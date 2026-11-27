@@ -1,153 +1,135 @@
 <!doctype html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cultura Boom Bap</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a cultura Boom Bap e organize seus artistas, álbuns e músicas favoritos.">
+  <title>Cultura Boom Bap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="cabecalho text-center py-5">
+    <div class="container py-3">
+      <span class="text-uppercase small fw-bold hero-kicker">A essência do Hip-Hop</span>
+      <h1 class="display-3 fw-bold mt-2">Cultura Boom Bap</h1>
+      <p class="lead text-light-emphasis mb-0">Conheça um pouco mais sobre o rap brasileiro</p>
+    </div>
+  </header>
 
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />\n    <link rel="stylesheet" href="index.css" />
-  </head>
-  <body>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
-    <header class="cabecalho text-center">
-      <div class="container">
-        <h1>Cultura Boom Bap</h1>
-        <p>Conheça um pouco mais sobre o rap brasileiro</p>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">BOOM BAP<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="pumagiu.html">Pumagiu</a></li>
+          <li class="nav-item"><a class="nav-link" href="febre90s.html">Febre 90s</a></li>
+          <li class="nav-item"><a class="nav-link" href="blackalien.html">Black Alien</a></li>
+          <li class="nav-item"><a class="nav-link" href="#colecao">Minha coleção</a></li>
+        </ul>
       </div>
-    </header>
+    </div>
+  </nav>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div class="container">
-        <a class="navbar-brand" href="index.html">Boom Bap</a>
+  <main class="container py-4 py-md-5">
+    <section class="intro-card p-4 p-md-5 mb-4">
+      <span class="section-eyebrow">Conheça o movimento</span>
+      <h2 class="section-title mt-2">O que é Boom Bap?</h2>
+      <p>O Boom Bap é um estilo muito conhecido dentro da cultura Hip-Hop. Ele possui batidas marcantes, samples e bastante destaque para as rimas dos MCs.</p>
+      <p class="mb-0">O estilo ficou muito conhecido principalmente durante os anos 80 e 90 e continua sendo importante para a cultura do rap.</p>
+    </section>
 
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#menu"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
+    <section class="intro-card p-4 p-md-5 mb-4">
+      <span class="section-eyebrow">Cena nacional</span>
+      <h2 class="section-title mt-2">Rap brasileiro</h2>
+      <p class="mb-0">O rap ganhou muita força no Brasil e passou a fazer parte da cultura de várias cidades. Os artistas brasileiros utilizam diferentes estilos de produção e escrita para expressar ideias, experiências e realidades.</p>
+    </section>
 
-        <div class="collapse navbar-collapse" id="menu">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" href="index.html">Início</a>
-            </li>
+    <section class="mb-5">
+      <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-3">
+        <div><span class="section-eyebrow">Explore</span><h2 class="section-title mt-2 mb-0">Artistas em destaque</h2></div>
+        <span class="text-secondary small">Conheça as páginas do projeto</span>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4"><article class="artist-card h-100 p-4"><span class="artist-number">01 / ARTISTA</span><h3 class="h4 mt-3">Pumagiu</h3><p class="text-light-emphasis">Rap, cultura Hip-Hop e a sonoridade Boom Bap.</p><a href="pumagiu.html" class="btn btn-danger">Conhecer <span aria-hidden="true">→</span></a></article></div>
+        <div class="col-md-4"><article class="artist-card h-100 p-4"><span class="artist-number">02 / PROJETO</span><h3 class="h4 mt-3">Febre 90s</h3><p class="text-light-emphasis">A influência e a estética do rap dos anos 90.</p><a href="febre90s.html" class="btn btn-danger">Conhecer <span aria-hidden="true">→</span></a></article></div>
+        <div class="col-md-4"><article class="artist-card h-100 p-4"><span class="artist-number">03 / MC</span><h3 class="h4 mt-3">Black Alien</h3><p class="text-light-emphasis">Um dos nomes importantes do rap brasileiro.</p><a href="blackalien.html" class="btn btn-danger">Conhecer <span aria-hidden="true">→</span></a></article></div>
+      </div>
+    </section>
 
-            <li class="nav-item">
-              <a class="nav-link" href="pumagiu.html">Pumagiu</a>
-            </li>
+    <section id="colecao" class="collection-section p-4 p-md-5 mb-4">
+      <div class="mb-4">
+        <span class="section-eyebrow">Interaja com o projeto</span>
+        <h2 class="section-title mt-2">Minha coleção Boom Bap</h2>
+        <p class="text-light-emphasis mb-0">Cadastre artistas, álbuns, músicas ou grupos que você curte. Marque seus favoritos, pesquise e organize sua lista.</p>
+      </div>
 
-            <li class="nav-item">
-              <a class="nav-link" href="febre90s.html">Febre 90s</a>
-            </li>
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-4"><div class="stat-card"><span class="stat-label">Itens cadastrados</span><strong id="totalItens">0</strong></div></div>
+        <div class="col-6 col-lg-4"><div class="stat-card"><span class="stat-label">Favoritos</span><strong id="totalFavoritos">0</strong></div></div>
+        <div class="col-12 col-lg-4"><div class="stat-card"><span class="stat-label">Categorias</span><strong id="totalCategorias">0</strong></div></div>
+      </div>
 
-            <li class="nav-item">
-              <a class="nav-link" href="blackalien.html">Black Alien</a>
-            </li>
-          </ul>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <form id="formColecao" class="form-panel" novalidate>
+            <h3 class="h5 mb-3">Adicionar à coleção</h3>
+            <div class="mb-3">
+              <label for="tituloItem" class="form-label">Nome do artista, álbum ou música</label>
+              <input type="text" class="form-control" id="tituloItem" maxlength="60" placeholder="Ex.: Racionais MC's" required>
+              <div class="invalid-feedback">Informe um nome com pelo menos 2 caracteres.</div>
+            </div>
+            <div class="mb-3">
+              <label for="categoriaItem" class="form-label">Categoria</label>
+              <select class="form-select form-control" id="categoriaItem" required>
+                <option value="">Selecione uma categoria</option>
+                <option>Artista</option><option>Álbum</option><option>Música</option><option>Grupo</option>
+              </select>
+              <div class="invalid-feedback">Escolha uma categoria.</div>
+            </div>
+            <div class="mb-3">
+              <label for="descricaoItem" class="form-label">Descrição (opcional)</label>
+              <textarea class="form-control" id="descricaoItem" rows="3" maxlength="180" placeholder="O que você gosta nesse som?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Adicionar à coleção</button>
+          </form>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <div class="flex-grow-1"><label for="buscaColecao" class="visually-hidden">Pesquisar na coleção</label><input type="search" id="buscaColecao" class="form-control" placeholder="Pesquisar na coleção..."></div>
+            <div><label for="filtroCategoria" class="visually-hidden">Filtrar por categoria</label><select id="filtroCategoria" class="form-select form-control"><option value="Todas">Todas as categorias</option><option>Artista</option><option>Álbum</option><option>Música</option><option>Grupo</option></select></div>
+            <button type="button" id="btnFavoritos" class="btn btn-outline-light filter-button" aria-pressed="false">♡ Favoritos</button>
+          </div>
+          <div id="listaColecao" class="collection-list" aria-live="polite"></div>
+          <p id="estadoVazio" class="empty-state text-center py-5 d-none">Nenhum item encontrado. Adicione algo à sua coleção!</p>
         </div>
       </div>
-    </nav>
+    </section>
 
-    <main class="container py-4 py-md-5">
-      <section class="card text-light border-secondary border-start border-danger border-4 shadow-lg p-4 mb-4">
-        <h2>O que é Boom Bap?</h2>
+    <section class="intro-card p-4 p-md-5">
+      <span class="section-eyebrow">Fale com a gente</span>
+      <h2 class="section-title mt-2">Envie uma mensagem</h2>
+      <p class="text-light-emphasis">Tem uma sugestão para o projeto? Preencha o formulário.</p>
+      <form id="formContato" class="row g-3" novalidate>
+        <div class="col-md-6"><label for="nome" class="form-label">Nome</label><input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required minlength="2"><div class="invalid-feedback">Digite seu nome.</div></div>
+        <div class="col-md-6"><label for="email" class="form-label">E-mail</label><input type="email" class="form-control" id="email" placeholder="seuemail@email.com" required><div class="invalid-feedback">Digite um e-mail válido.</div></div>
+        <div class="col-12"><label for="mensagem" class="form-label">Mensagem</label><textarea class="form-control" id="mensagem" rows="3" placeholder="Digite sua mensagem" required minlength="5"></textarea><div class="invalid-feedback">Escreva uma mensagem com pelo menos 5 caracteres.</div></div>
+        <div class="col-12"><button type="submit" class="btn btn-danger">Enviar mensagem</button></div>
+      </form>
+    </section>
+  </main>
 
-        <p>
-          Boom Bap é um estilo muito conhecido dentro da cultura Hip-Hop. Ele
-          possui batidas marcantes, samples e bastante destaque para as rimas
-          dos MCs.
-        </p>
-
-        <p>
-          O estilo ficou muito conhecido principalmente durante os anos 80 e 90
-          e continua sendo importante para a cultura do rap.
-        </p>
-      </section>
-
-      <section class="card text-light border-secondary border-start border-danger border-4 shadow-lg p-4 mb-4">
-        <h2>Rap brasileiro</h2>
-
-        <p>
-          O rap ganhou muita força no Brasil e passou a fazer parte da cultura
-          de várias cidades. Os artistas brasileiros utilizam diferentes estilos
-          de produção e escrita.
-        </p>
-      </section>
-
-      <section class="card text-light border-secondary border-start border-danger border-4 shadow-lg p-4">
-        <h2 class="mb-4">Artistas</h2>
-
-        <!-- Sistema de colunas do Bootstrap -->
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div class="card artista h-100">
-              <div class="card-body">
-                <h3 class="card-title">Pumagiu</h3>
-
-                <p class="card-text">Conheça a página sobre Pumagiu.</p>
-
-                <a href="pumagiu.html" class="btn btn-danger"> Conhecer </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="card artista h-100">
-              <div class="card-body">
-                <h3 class="card-title">Febre 90s</h3>
-
-                <p class="card-text">Conheça a página sobre Febre 90s.</p>
-
-                <a href="febre90s.html" class="btn btn-danger"> Conhecer </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="card artista h-100">
-              <div class="card-body">
-                <h3 class="card-title">Black Alien</h3>
-
-                <p class="card-text">Conheça um dos nomes do rap brasileiro.</p>
-
-                <a href="blackalien.html" class="btn btn-danger"> Conhecer </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <form action="/processa-dados" method="post" class="mt-4 p-4 bg-black rounded-3 border border-secondary">
-          <div class="mb-3">
-            <label for="nome" class="form-label">Nome</label>
-            <input type="text" class="form-control" id="nome" name="usuario_nome" placeholder="Digite seu nome" required />
-          </div>
-          <div class="mb-3">
-            <label for="email" class="form-label">E-mail</label>
-            <input type="email" class="form-control" id="email" name="usuario_email" placeholder="seuemail@email.com" required />
-          </div>
-          <div class="mb-3">
-            <label for="mensagem" class="form-label">Mensagem</label>
-            <textarea class="form-control" id="mensagem" name="usuario_msg" placeholder="Digite sua mensagem"></textarea>
-          </div>
-          <div class="button">
-            <button type="submit" class="btn btn-danger">Enviar mensagem</button>
-          </div>
-        </form>
-      </section>
-    </main>
-
-    <footer class="rodape text-center"></footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
+  <footer class="text-center py-4 mt-5"><div class="container"><p class="mb-1 fw-bold">BOOM BAP<span class="brand-dot">.</span></p><small>Projeto acadêmico — Cultura Hip-Hop e Rap brasileiro</small></div></footer>
+  <div id="mensagemFeedback" class="toast-feedback" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
 </html>
